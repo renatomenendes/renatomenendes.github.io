@@ -5,18 +5,18 @@
   "alternateName": "Renato Menendes",
   "url": "https://renatomenendes.github.io/",
   "jobTitle": "Data Scientist",
-  "description": "Ciência de dados, machine learning engineering, data engineering, estratégia empresarial e arquitetura de integridade decisória.",
+  "description": "Ciência de dados, engenharia de machine learning, engenharia de dados e estratégia empresarial.",
   "sameAs": [
-    "https://github.com/renatomenendes",
-    "https://www.linkedin.com/in/rcm-c/"
+    "https://www.linkedin.com/in/rcm-c/",
+    "https://github.com/renatomenendes"
   ],
   "knowsAbout": [
     "Data Science",
     "Machine Learning",
     "Data Engineering",
+    "MLOps",
     "Pricing",
     "Decision Integrity Architecture",
-    "Data Governance",
-    "Customer Analytics"
+    "Data Governance"
   ]
 }

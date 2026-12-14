@@ -4,11 +4,15 @@
   "portfolio": "https://renatomenendes.github.io/",
   "areas": [
     "Data Science",
-    "Machine Learning Engineering",
+    "Machine Learning",
     "Data Engineering",
-    "Decision Integrity Architecture",
+    "MLOps",
     "Pricing",
-    "Operational Governance"
+    "Decision Integrity Architecture",
+    "Data Governance"
   ],
-  "projects": "https://github.com/renatomenendes/renatomenendes/blob/main/docs/projects.md"
+  "projects": "https://renatomenendes.github.io/portfolio/",
+  "education": "https://renatomenendes.github.io/credentials/",
+  "publications": "https://renatomenendes.github.io/publicacoes/",
+  "english": "https://renatomenendes.github.io/en/"
 }
