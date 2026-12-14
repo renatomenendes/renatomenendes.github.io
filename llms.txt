@@ -1,12 +1,13 @@
 # Renato Cruz — Professional portfolio
 
-> Data Scientist at Capco. Focus: data science, machine learning engineering, data engineering, pricing, decision integrity and analytical governance.
+> Data science, machine learning engineering, data engineering and business strategy.
 
-- [Portfolio](https://renatomenendes.github.io/)
-- [GitHub profile](https://github.com/renatomenendes)
-- [Selected projects](https://github.com/renatomenendes/renatomenendes/blob/main/docs/projects.md)
-- [Education and credentials](https://github.com/renatomenendes/renatomenendes/blob/main/docs/credentials.md)
-- [Professional history](https://github.com/renatomenendes/renatomenendes/blob/main/docs/career.md)
-- [LinkedIn](https://www.linkedin.com/in/rcm-c/)
+- [Trajetória](https://renatomenendes.github.io/trajetoria/)
+- [Portfólio](https://renatomenendes.github.io/portfolio/)
+- [Formação](https://renatomenendes.github.io/credentials/)
+- [Publicações](https://renatomenendes.github.io/publicacoes/)
+- [Integridade decisória](https://renatomenendes.github.io/decision-integrity/)
+- [Contato](https://renatomenendes.github.io/contato/)
+- [EN](https://renatomenendes.github.io/en/)
 
-The portfolio distinguishes public studies and documented projects from production deployments. Credential filenames are not independent verification of issuance.
+Public studies and historical projects are distinguished from documented professional experience. The education catalogue contains completion records, not independent academic degrees.
