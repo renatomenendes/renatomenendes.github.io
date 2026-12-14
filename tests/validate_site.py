@@ -68,6 +68,15 @@ def run() -> None:
                             if target.fragment:
                                 source = local.read_text(encoding="utf-8")
                                 assert f'id="{target.fragment}"' in source, href
+                    page.goto(urljoin(base, "publicacoes/"))
+                    episodes = page.locator(
+                        '#podcast a[href*="open.spotify.com/episode/"]'
+                    ).evaluate_all("(elements) => elements.map(e => e.href)")
+                    assert len(episodes) == 12
+                    assert len(set(episodes)) == 12
+                    assert page.locator(
+                        '#podcast a[href="https://open.spotify.com/show/0qUGIXUIqhvw3IEtZJveV4"]'
+                    ).count() == 1
                     page.goto(urljoin(base, "credentials/catalogo/"))
                     assert page.locator("tbody tr").count() == 257
                     page.locator("#catalog-search").fill("Databricks")
