@@ -10,10 +10,15 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = sorted(ROOT.rglob("index.html"))
+SCREENSHOTS = Path("/tmp/portfolio-screenshots")
+VISUAL_ROUTES = {
+    ".", "portfolio", "portfolio/retencao", "credentials", "publicacoes"
+}
 
 
 def run() -> None:
     """Check navigation, layout, browser errors, and catalogue filtering."""
+    SCREENSHOTS.mkdir(parents=True, exist_ok=True)
     handler = partial(SimpleHTTPRequestHandler, directory=str(ROOT))
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
         worker = Thread(target=server.serve_forever, daemon=True)
@@ -38,6 +43,14 @@ def run() -> None:
                         assert page.evaluate(
                             "document.documentElement.scrollWidth <= innerWidth + 1"
                         ), f"Horizontal overflow: {url} ({width}px)"
+                        if route in VISUAL_ROUTES:
+                            name = route.replace("/", "-")
+                            name = "home" if name == "." else name
+                            page.screenshot(
+                                path=SCREENSHOTS / f"{name}-{width}.png",
+                                full_page=True,
+                                animations="disabled",
+                            )
                         ids = page.locator("[id]").evaluate_all(
                             "(elements) => elements.map(e => e.id)"
                         )
